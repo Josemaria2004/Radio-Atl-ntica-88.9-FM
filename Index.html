@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radio Atlántica 88.9 FM</title>
+  <script>
+      (function() {
+        // Revisa la preferencia guardada en localStorage
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark') {
+          // Si es 'dark', añade el atributo 'data-theme' al <html>
+          // antes de que la página se pinte
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  <link rel="icon" href="IMAGENES/ICON.jpg" type="image/png">
+  <link rel="stylesheet" href="DECORATIVO/estiloPral.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header id="cabecera">
+    <div class="logo-container">
+      <img src="IMAGENES/LOGO-RADIO.png" alt="Logo Radio Atlántica" class="logo">
+      <h1 class="eslogan">Radio Atlántica 88.9 FM - Un pueblo en sintonía</h1>
+    </div>
+  </header>
+
+  <nav id="nav">
+    <a href="index.html" class="active">Inicio</a>
+    <a href="programacion.html">Programación</a>
+    <a href="contacto.html">Contacto</a>
+
+    <div class="theme-switch-wrapper">
+      <label class="theme-switch" for="dark-mode-toggle" title="Activar modo oscuro">
+        <input type="checkbox" id="dark-mode-toggle" />
+        <span class="slider">
+          <i class="fas fa-sun"></i> <i class="fas fa-moon"></i> </span>
+      </label>
+    </div>
+    </nav>
+
+  <main id="principal">
+    <section id="contenido">
+      <h2>Bienvenidos a Radio Atlántica 88.9 FM</h2>
+      <p>Radio Atlántica es una emisora líder que transmite desde el corazón de Santa Cruz de la Sierra, Bolivia, ofreciendo información, música y cultura.</p>
+      <p>Nuestro objetivo es mantener a los oyentes informada, entretenida y conectada con la mejor programación variada y de alta calidad.</p>
+
+<h2>Clima</h2>
+      <div id="ww_1c2364eb08c04" v='1.3' loc='id' a='{"t":"responsive","lang":"es","sl_lpl":1,"ids":["wl12147"],"font":"Arial","sl_ics":"one_a","sl_sot":"celsius","cl_bkg":"image","cl_font":"#FFFFFF","cl_cloud":"#FFFFFF","cl_persp":"#81D4FA","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722","cl_odd":"#0000000a"}'><a href="https://weatherwidget.org/" id="ww_1c2364eb08c04_u" target="_blank">Weather widget</a></div>
+  <script async src="https://app3.weatherwidget.org/js/?id=ww_1c2364eb08c04"></script>
+      
+      <div class="destacado">
+  <h3>¡Al Aire Ahora!</h3>
+  <p>
+    <strong>Programa:</strong> <span id="programa-actual">--</span><br>
+    <strong>Horario:</strong> <span id="horario-actual">--:-- - --:--</span>
+  </p>
+  <hr style="border:0; border-top: 1px solid #ddd;">
+  <p><strong>A CONTINUACIÓN:</strong> <span id="programa-siguiente">--</span></p>
+  <a href="programacion.html" class="btn-ver-mas">Ver Programación Completa</a>
+</div>
+    </section>
+
+    <aside id="aside">
+
+  <!-- PLAYER PERSONALIZADO -->
+<div class="player-custom" id="player-custom" aria-live="polite">
+  <h4>🎶 En Vivo — Radio Atlántica 88.9 FM</h4>
+
+  <!-- elemento audio real (stream) -->
+  <audio id="player" preload="none">
+    <source src="https://solo.disfrutaenlared.com:7788/stream" type="audio/mpeg">
+    Tu navegador no soporta la reproducción de audio.
+  </audio>
+
+  <!-- controles visuales -->
+  <div class="player-controls">
+    <button id="play-btn" class="play-btn" aria-label="Reproducir" title="Reproducir">
+      <i class="fas fa-play" aria-hidden="true"></i>
+    </button>
+
+    <div class="progress-wrap" aria-hidden="true">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <div class="volume-wrap">
+      <label for="volume" class="visually-hidden">Volumen</label>
+      <input id="volume" type="range" min="0" max="1" step="0.01" value="1" aria-label="Control de volumen">
+    </div>
+  </div>
+
+  <div class="player-status" id="player-status" aria-live="polite">Estado: listo</div>
+</div>
+        <h3>Síguenos en redes</h3>
+      <div class="social-buttons">
+        <a href="https://www.facebook.com/radioatlanticabolivia" target="_blank" class="social-btn facebook">
+          <i class="fab fa-facebook-f"></i> Facebook
+        </a>
+        <a href="https://www.instagram.com/radio_atlantica_fm889" target="_blank" class="social-btn instagram">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.youtube.com/@radioatlanticabolivia8195/featured" target="_blank" class="social-btn youtube">
+          <i class="fab fa-youtube"></i> YouTube
+        </a>
+        <a href="https://wa.me/59170821100" target="_blank" class="social-btn whatsapp">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        
+      </div>
+    </aside>
+  </main> <footer id="pie">
+    &copy; 2025 Radio Atlántica. Todos los derechos reservados.
+  </footer>
+  
+<script src="PROGRAMACION/script.js"></script>
+<div class="chatbot-container">
+    <button id="chatbot-toggle" class="chatbot-toggle-button" aria-label="Abrir chat">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <div id="chatbot-window" class="chatbot-window" role="log" aria-live="polite">
+        <div class="chatbot-header">
+            <h4>¡Chatea con nosotros!</h4>
+            <button id="chatbot-close" class="chatbot-close-button" aria-label="Cerrar chat">&times;</button>
+        </div>
+        
+        <div id="chatbot-body" class="chatbot-body">
+            <div class="chat-message bot">
+                <p>¡Hola! Soy el asistente virtual de Radio Atlántica. ¿En qué puedo ayudarte? 🤖</p>
+                <span class="chat-timestamp">Bot</span>
+            </div>
+        </div>
+        
+        <div class="chatbot-footer">
+            <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje..." aria-label="Mensaje">
+            <button id="chatbot-send" class="chatbot-send-button" aria-label="Enviar">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

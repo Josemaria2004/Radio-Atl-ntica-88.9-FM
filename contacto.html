@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Radio Atlántica 88.9 FM</title>
+  
+  <meta name="description" content="Contacta con Radio Atlántica 88.9 FM. Envíanos tus preguntas, saludos o comentarios.">
+  
+  <script>
+    (function() {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  
+  <link rel="icon" href="IMAGENES/ICON.jpg" type="image/png">
+  
+  <link rel="stylesheet" href="DECORATIVO/estiloPral.css">
+  <link rel="stylesheet" href="DECORATIVO/estiloCont.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header id="cabecera">
+  <div class="logo-container">
+    <img src="IMAGENES/LOGO-RADIO.png" alt="Logo Radio Atlántica" class="logo">
+    <h1 class="eslogan">Radio Atlántica 88.9 FM - Un pueblo en sintonía</h1>
+  </div>
+</header>
+
+<nav id="nav">
+  <a href="index.html">Inicio</a>
+  <a href="programacion.html">Programación</a>
+  <a href="contacto.html" class="active">Contacto</a> <div class="theme-switch-wrapper">
+    <label class="theme-switch" for="dark-mode-toggle" title="Activar modo oscuro">
+      <input type="checkbox" id="dark-mode-toggle" />
+      <span class="slider">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon"></i>
+      </span>
+    </label>
+  </div>
+</nav>
+
+<main id="principal">
+
+  <section id="contenido">
+    
+    <section class="hero-contact">
+      <h1>¡Estamos para escucharte!</h1>
+      <p>Comunícate con nosotros por cualquiera de estos medios</p>
+    </section>
+
+    <div class="container">
+
+      <div class="contact-cards fade-in">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>WhatsApp</h3>
+          <p>Envíanos un mensaje directo y te responderemos de inmediato</p>
+          <a href="https://wa.me/59170821100" target="_blank" class="contact-btn">
+            <i class="fab fa-whatsapp"></i> Chatear Ahora
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <h3>Correo Electrónico</h3>
+          <p>Escríbenos para consultas, sugerencias o colaboraciones</p>
+          <a href="mailto:radioatlantica@yahoo.es" class="contact-btn">
+            <i class="fas fa-paper-plane"></i> Enviar Email
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3>Llámanos</h3>
+          <p>Estamos disponibles para atender tus llamadas</p>
+          <a href="tel:+591 (3)3339922" class="contact-btn">
+            <i class="fas fa-phone"></i> +591 (3)333-99-22
+          </a>
+        </div>
+      </div>
+
+      <div class="form-map-section fade-in">
+        <div class="form-container">
+          <h2 class="section-title">Envíanos un Mensaje</h2>
+          
+          <div id="success-message" class="success-message">
+            ¡Mensaje enviado con éxito! Te responderemos pronto.
+          </div>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="nombre">Nombre Completo</label>
+              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" name="telefono" required placeholder="+591 ..." pattern="[0-9+ ]{7,15}">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo Electrónico</label>
+              <input type="email" id="email" name="email" required placeholder="tu@email.com">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="form-group">
+              <label for="asunto">Asunto</label>
+              <input type="text" id="asunto" name="asunto" required placeholder="¿De qué quieres hablar?">
+              <i class="fas fa-tag"></i>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" required placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Enviar Mensaje
+            </button>
+          </form>
+        </div>
+
+        <div class="map-container">
+          <h2 class="section-title">Nuestra Ubicación</h2>
+          <div class="map-wrapper">
+            <iframe 
+              src="https://www.google.com/maps?q=Calle+Arenales+889+Santa+Cruz+Bolivia&output=embed"
+              allowfullscreen 
+              loading="lazy">
+            </iframe>
+          </div>
+          <div class="map-info">
+            <p><i class="fas fa-map-marker-alt"></i> <strong>Dirección:</strong> Calle Arenales Nº 889</p>
+            <p><i class="fas fa-location-arrow"></i> <strong>Referencia:</strong> Entre 1º y 2º anillo</p>
+            <p><i class="fas fa-city"></i> <strong>Ciudad:</strong> Santa Cruz de la Sierra, Bolivia</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-section fade-in">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>¿Cuál es el horario de atención?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Nuestro horario de atención es de lunes a viernes de 8:00 AM a 6:00 PM. Sin embargo, nuestra transmisión es 24/7.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>¿Cómo puedo participar en un programa?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Puedes contactarnos por WhatsApp o llamar durante el programa en vivo. También puedes enviarnos un mensaje a través de nuestras redes sociales.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>¿Hacen publicidad para empresas?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            ¡Sí! Ofrecemos diversos paquetes publicitarios. Contáctanos por email a radioatlantica_gerencia@hotmail.com para más información.
+          </div>
+        </div>
+      </div>
+
+    </div> </section>
+
+  <aside id="aside">
+
+    <div class="player-custom" id="player-custom" aria-live="polite">
+      <h4>🎶 En Vivo — Radio Atlántica 88.9 FM</h4>
+      <audio id="player" preload="none">
+        <source src="https://solo.disfrutaenlared.com:7788/stream" type="audio/mpeg">
+        Tu navegador no soporta la reproducción de audio.
+      </audio>
+      <div class="player-controls">
+        <button id="play-btn" class="play-btn" aria-label="Reproducir" title="Reproducir">
+          <i class="fas fa-play" aria-hidden="true"></i>
+        </button>
+        <div class="progress-wrap" aria-hidden="true">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="volume-wrap">
+          <label for="volume" class="visually-hidden">Volumen</label>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="1" aria-label="Control de volumen">
+        </div>
+      </div>
+      <div class="player-status" id="player-status" aria-live="polite">Estado: listo</div>
+    </div>
+    
+    <h3>Síguenos en redes</h3>
+    <div class="social-buttons">
+      <a href="https://www.facebook.com/radioatlanticabolivia" target="_blank" class="social-btn facebook">
+        <i class="fab fa-facebook-f"></i> Facebook
+      </a>
+      <a href="https://www.instagram.com/radio_atlantica_fm889" target="_blank" class="social-btn instagram">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+      <a href="https://www.youtube.com/@radioatlanticabolivia8195/featured" target="_blank" class="social-btn youtube">
+        <i class="fab fa-youtube"></i> YouTube
+      </a>
+      <a href="https://wa.me/59170821100" target="_blank" class="social-btn whatsapp">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </aside>
+  
+</main>
+
+<footer id="pie">
+  © 2025 Radio Atlántica. Todos los derechos reservados.
+</footer>
+
+<div class="chatbot-container">
+  <button id="chatbot-toggle" class="chatbot-toggle-button" aria-label="Abrir chat">
+      <i class="fas fa-comment-dots"></i>
+  </button>
+  <div id="chatbot-window" class="chatbot-window" role="log" aria-live="polite">
+      <div class="chatbot-header">
+          <h4>¡Chatea con nosotros!</h4>
+          <button id="chatbot-close" class="chatbot-close-button" aria-label="Cerrar chat">×</button>
+      </div>
+      <div id="chatbot-body" class="chatbot-body">
+          <div class="chat-message bot">
+              <p>¡Hola! Soy el asistente virtual de Radio Atlántica. ¿En qué puedo ayudarte? 🤖</p>
+              <span class="chat-timestamp">Bot</span>
+          </div>
+      </div>
+      <div class="chatbot-footer">
+          <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje..." aria-label="Mensaje">
+          <button id="chatbot-send" class="chatbot-send-button" aria-label="Enviar">
+              <i class="fas fa-paper-plane"></i>
+          </button>
+      </div>
+  </div>
+</div>
+
+<script src="PROGRAMACION/script.js"></script> 
+<script src="PROGRAMACION/scriptContacto.js"></script> </body>
+</html>

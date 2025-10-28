@@ -1,0 +1,107 @@
+/* --- 2. Estilos Tabla Mejorada (4 columnas) --- */
+.tabla-programacion {
+  width: 100%;
+  margin-top: 25px;
+  box-shadow: 0 5px 15px var(--color-shadow); /* CAMBIADO */
+  border-radius: 8px;
+  overflow: hidden; 
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px; 
+}
+
+th, td {
+  padding: 14px 15px; 
+  text-align: left;
+  border-bottom: 1px solid var(--color-border); /* CAMBIADO */
+  white-space: nowrap; 
+}
+
+thead th {
+  background-color: var(--color-primary-dark); /* CAMBIADO */
+  color: var(--color-accent);               /* CAMBIADO */
+  font-weight: 700;
+  font-size: 1.05rem; 
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* Columna de Horario y Días (más angostas) */
+thead th:nth-child(1),
+tbody td:nth-child(1),
+thead th:nth-child(2),
+tbody td:nth-child(2) {
+  width: 20%;
+}
+
+tbody tr {
+  background-color: var(--color-surface); /* CAMBIADO */
+  transition: background-color 0.2s ease-in-out;
+}
+tbody tr:nth-child(even) {
+  background-color: var(--color-bg); /* CAMBIADO */
+}
+tbody tr:hover {
+  background-color: #e6f1ff; /* Mantenemos este hover específico */
+  color: var(--color-primary-dark); /* CAMBIADO */
+}
+
+/* --- 3. Estilo para el módulo "Al Aire" --- */
+.destacado {
+  max-width: 600px; 
+  margin-left: auto;
+  margin-right: auto;
+  /* Hereda los colores (fondo, borde, texto) desde estiloPral.css */
+}
+
+/* --- 4. Estilos para Programas Destacados --- */
+.destacados-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--color-border); /* CAMBIADO */
+  padding-bottom: 40px;
+}
+
+.programa-card {
+  background: var(--color-surface);     /* CAMBIADO */
+  border: 1px solid var(--color-border); /* CAMBIADO */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px var(--color-shadow); /* CAMBIADO */
+  width: 300px;
+  overflow: hidden; 
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+}
+
+.programa-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px var(--color-shadow); /* CAMBIADO */
+}
+
+.programa-card img {
+  width: 110%; 
+  height: 300px; 
+  object-fit: cover; 
+  background-color: var(--color-border); /* CAMBIADO */
+}
+
+.programa-card h3 {
+  color: var(--color-heading); /* CAMBIADO */
+  padding: 15px 20px 5px 20px;
+  margin: 0;
+}
+
+.programa-card p {
+  padding: 0 20px 20px 20px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-text-primary); /* CAMBIADO */
+}
